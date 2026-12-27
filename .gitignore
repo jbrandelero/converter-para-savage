@@ -1,0 +1,10 @@
+# Conteudo de livro nunca entra neste repositorio
+swade-core.json
+numeros-do-core.md
+*.pdf
+projetos/
+out/
+# Sobras
+__pycache__/
+*.pyc
+.DS_Store

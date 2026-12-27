@@ -1,0 +1,74 @@
+{
+ "_": "type -> category aceitas pelo app (null = sem category). Se o swade-core.json do projeto discordar, vale ele.",
+ "ancestry": [
+  null
+ ],
+ "rule": [
+  "ancestry-ability",
+  "ancestry-rules",
+  "attribute",
+  "character-creation",
+  "combat",
+  "core",
+  "derived-stat",
+  "gear-rules",
+  "gm",
+  "monster-ability",
+  "powers",
+  "setting",
+  "situational",
+  "tools"
+ ],
+ "bestiary": [
+  null
+ ],
+ "edge": [
+  "arcane-background",
+  "background",
+  "combat",
+  "leadership",
+  "legendary",
+  "power",
+  "professional",
+  "social",
+  "weird"
+ ],
+ "weapon": [
+  "firearm",
+  "melee",
+  "ranged",
+  "special"
+ ],
+ "armor": [
+  "futuristic",
+  "medieval",
+  "modern",
+  "shield"
+ ],
+ "gear": [
+  "adventuring",
+  "air",
+  "ammunition",
+  "animals-and-tack",
+  "clothing",
+  "defense",
+  "electronics",
+  "firearm-accessories",
+  "food",
+  "ground",
+  "surveillance",
+  "watercraft"
+ ],
+ "hindrance": [
+  "major",
+  "minor",
+  "minor/major"
+ ],
+ "power": [
+  null,
+  "modifier"
+ ],
+ "skill": [
+  null
+ ]
+}

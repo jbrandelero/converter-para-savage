@@ -1,0 +1,12 @@
+{
+ "titulo": "Meu Cenário", "sub": "para Savage Worlds", "autor": "", "aviso": "Uso particular. Não distribuir.",
+ "capa": null, "campo_marca": "era", "curiosidades": null,
+ "creditos": ["Uso particular. Não distribuir.", "Baseado em [obra], que pertence aos seus donos. Savage Worlds é marca da Pinnacle Entertainment Group.", "Fontes: cite cada uma."],
+ "livros": [
+  {"titulo": "Livro do Jogador", "sub": "Personagens e poderes", "cor": "#0E7C86", "capa": null, "capitulos": [
+   {"titulo": "Regras", "arquivo": "meu-core.json", "tipo": "rule", "ordem": "arquivo"},
+   {"titulo": "Vantagens", "sub": "O que cada um faz de melhor", "arquivo": ["meu-core.json"], "tipo": "edge", "secao_por": {"combat": "Combate", "background": "Antecedente"}},
+   {"titulo": "Poderes", "arquivo": "meu-core.json", "tipo": "power"}]},
+  {"titulo": "Bestiário", "cor": "#A3222B", "capitulos": [
+   {"titulo": "Criaturas", "arquivo": "meu-bestiario.json", "tipo": "bestiary"}]}]
+}
